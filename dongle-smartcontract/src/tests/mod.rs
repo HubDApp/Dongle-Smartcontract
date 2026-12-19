@@ -102,6 +102,8 @@ mod proptest_pagination;
 mod proptest_validation;
 // Property-based fuzzing harness for contract invariants (issue #939)
 mod fuzz_test_harness;
+// Property-based invariant preservation across random operation sequences (issue #981)
+mod proptest_invariants;
 // Recommendation generation, personalization, A/B testing, and conversion funnel
 mod recommendations;
 // Issue #221: fee amount boundary tests
