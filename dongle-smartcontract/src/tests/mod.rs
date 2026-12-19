@@ -208,4 +208,6 @@ mod emergency_state_integrity_973;
 mod compatibility_974;
 // Issue #975: Performance testing with realistic data volumes
 mod performance_volume_975;
+// Issue #967: Test data migration and upgrade paths (v1.0 -> v2.0)
+mod upgrade_paths_967;
 
