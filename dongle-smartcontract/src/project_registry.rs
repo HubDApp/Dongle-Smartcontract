@@ -238,6 +238,8 @@ impl ProjectRegistry {
             security_contact_verified: false,
             language_code: params.language_code.clone(),
             verification_requirements: params.verification_requirements.clone(),
+            deleted_at: None,
+            recoverable_until: 0,
         };
 
         // Get current owner projects
